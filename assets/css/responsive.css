@@ -1,0 +1,1217 @@
+/* ==========================================
+   GLOWCRAFT STUDIO — RESPONSIVE FOUNDATION
+   Must load after all other CSS files.
+   ========================================== */
+
+/* Large tablets and smaller desktops */
+@media (max-width: 1024px) {
+  :root {
+    --header-height: 72px;
+    --section-spacing: 4rem;
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .nav-list {
+    gap: var(--space-4);
+  }
+}
+
+/* Tablets and mobile navigation */
+@media (max-width: 768px) {
+  :root {
+    --header-height: 68px;
+    --section-spacing: 3.5rem;
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .header-container {
+    flex-wrap: wrap;
+    column-gap: var(--space-4);
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+    margin-left: auto;
+  }
+
+  .site-nav {
+    display: none;
+    flex-basis: 100%;
+    width: 100%;
+    padding-bottom: var(--space-4);
+  }
+
+  .site-nav.is-open {
+    display: block;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-1);
+  }
+
+  .nav-link {
+    display: flex;
+    width: 100%;
+    padding-inline: var(--space-3);
+  }
+
+  .header-cta {
+    width: 100%;
+    margin-top: var(--space-3);
+  }
+
+  .footer-container {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-8);
+  }
+
+  .footer-bottom-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+  :root {
+    --container-padding: 1rem;
+    --header-height: 64px;
+    --section-spacing: 3rem;
+  }
+
+  .site-brand .brand-icon,
+  .footer-brand .brand-icon {
+    max-width: 34px;
+    max-height: 34px;
+  }
+
+  .site-brand .brand-wordmark,
+  .footer-brand .brand-wordmark {
+    max-width: 135px;
+  }
+
+  .section-heading {
+    margin-bottom: var(--space-8);
+  }
+
+  .section-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .section-actions .btn {
+    width: 100%;
+  }
+
+  .footer-container {
+    gap: var(--space-6);
+  }
+}
+
+/* =================================================
+   01. HERO SECTION RESPONSIVE STARTED
+================================================== */
+
+/* Tablets and smaller desktops */
+@media (max-width: 1024px) {
+  main > .hero-section {
+    min-height: calc(100svh - var(--header-height, 72px));
+    padding-block: 4rem;
+  }
+
+  .hero-content {
+    max-width: 740px;
+  }
+
+  .hero-title {
+    font-size: clamp(3.5rem, 8vw, 6.25rem);
+  }
+}
+
+/* Tablets and mobile devices */
+@media (max-width: 768px) {
+  main > .hero-section {
+    min-height: calc(100svh - var(--header-height, 68px));
+    padding-block: 4rem;
+
+    background-position:
+      center,
+      57% center;
+  }
+
+  .hero-content {
+    max-width: 600px;
+  }
+
+  .hero-title {
+    font-size: clamp(3.1rem, 9.5vw, 5.5rem);
+  }
+
+  .hero-description {
+    max-width: 520px;
+    font-size: 1.05rem;
+  }
+
+  .hero-cta {
+    min-height: 58px;
+  }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+  main > .hero-section {
+    min-height: calc(100svh - var(--header-height, 64px));
+    padding-block: 3.5rem;
+
+    background-image:
+      linear-gradient(rgba(40, 15, 29, 0.76), rgba(40, 15, 29, 0.8)),
+      url("../images/hero/Plum-Toned Orchid Spa Sanctuary.webp");
+
+    background-position:
+      center,
+      57% center;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-eyebrow {
+    gap: 0.65rem;
+    margin-bottom: 1.4rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+  }
+
+  .hero-eyebrow-line {
+    width: 30px;
+  }
+
+  .hero-title {
+    font-size: clamp(2.75rem, 12vw, 4.1rem);
+    line-height: 1.05;
+  }
+
+  .hero-flourish {
+    width: 140px;
+    margin-block: 1.2rem;
+  }
+
+  .hero-description {
+    max-width: 360px;
+    font-size: 0.95rem;
+    line-height: 1.65;
+  }
+
+  .hero-cta {
+    width: auto;
+    max-width: 100%;
+    min-height: 56px;
+    margin-top: 1.8rem;
+    padding-inline: 1.5rem;
+    font-size: 0.95rem;
+  }
+
+  .hero-cta-icon {
+    width: 21px;
+    height: 21px;
+  }
+}
+
+/* Short browser viewports */
+@media (max-height: 650px) and (min-width: 769px) {
+  main > .hero-section {
+    min-height: 0;
+    padding-block: 3rem;
+  }
+
+  .hero-title {
+    font-size: clamp(3.5rem, 6vw, 5.5rem);
+  }
+
+  .hero-flourish {
+    margin-block: 0.8rem;
+  }
+
+  .hero-cta {
+    margin-top: 1.5rem;
+  }
+}
+
+/* =================================================
+   01. HERO SECTION RESPONSIVE ENDED
+================================================== */
+
+/* =================================================
+   02. ABOUT US SECTION RESPONSIVE STARTED
+================================================== */
+
+/* Smaller desktop screens */
+@media (max-width: 1200px) {
+  .about-container {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 2rem;
+  }
+
+  .about-image-frame {
+    max-width: 410px;
+  }
+
+  .about-title {
+    font-size: clamp(2rem, 3.4vw, 3.2rem);
+  }
+
+  .about-benefit {
+    padding-inline: 0.4rem;
+  }
+}
+
+/* Tablets */
+@media (max-width: 900px) {
+  main > .section.about-section {
+    min-height: 0;
+    padding-block: 3.5rem;
+  }
+
+  .about-container {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+
+  .about-image-frame {
+    max-width: 440px;
+  }
+
+  .about-content {
+    width: 100%;
+    max-width: 700px;
+    margin-inline: auto;
+  }
+
+  .about-title {
+    font-size: clamp(2.4rem, 5.5vw, 3.5rem);
+  }
+
+  .about-description {
+    text-align: center;
+  }
+
+  .about-benefits {
+    margin-top: 2rem;
+  }
+
+  .about-cta {
+    align-self: center;
+  }
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+  main > .section.about-section {
+    padding-block: 3rem;
+  }
+
+  .about-container {
+    gap: 2rem;
+  }
+
+  .about-image-frame {
+    max-width: 360px;
+    border-radius: 65px 30px 30px 30px;
+  }
+
+  .about-eyebrow {
+    margin-bottom: 1rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.23em;
+  }
+
+  .about-title {
+    font-size: clamp(2rem, 8vw, 2.8rem);
+  }
+
+  .about-flourish {
+    margin-block: 0.9rem 1.2rem;
+  }
+
+  .about-description {
+    font-size: 0.95rem;
+    line-height: 1.75;
+  }
+
+  .about-benefits {
+    gap: 0.5rem;
+    margin-top: 1.8rem;
+  }
+
+  .about-benefit {
+    padding-inline: 0.25rem;
+  }
+
+  .about-benefit svg {
+    width: 36px;
+    height: 36px;
+  }
+
+  .about-benefit h3 {
+    font-size: 0.85rem;
+  }
+
+  .about-benefit p {
+    font-size: 0.75rem;
+  }
+
+  .about-benefit p br {
+    display: none;
+  }
+
+  .about-cta {
+    min-height: 52px;
+    margin-top: 2rem;
+    padding: 0.8rem 1.4rem;
+    font-size: 0.95rem;
+  }
+}
+
+/* Very narrow mobile screens */
+@media (max-width: 360px) {
+  .about-benefits {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .about-benefit + .about-benefit {
+    border-left: 0;
+    border-top: 1px solid #e9bdb8;
+    padding-top: 1rem;
+  }
+}
+
+/* Short desktop viewports */
+@media (max-height: 700px) and (min-width: 901px) {
+  main > .section.about-section {
+    min-height: 0;
+    padding-block: 2rem;
+  }
+
+  .about-image-frame {
+    max-width: 360px;
+  }
+
+  .about-flourish {
+    margin-block: 0.7rem 1rem;
+  }
+
+  .about-benefits {
+    margin-top: 1.25rem;
+  }
+
+  .about-cta {
+    margin-top: 1.4rem;
+  }
+}
+
+/* =================================================
+   02. ABOUT US SECTION RESPONSIVE ENDED
+================================================== */
+
+/* =================================================
+   04. WHY CHOOSE US SECTION RESPONSIVE STARTED
+================================================== */
+
+/* Smaller desktops */
+@media (max-width: 1200px) {
+  .why-choose-us-card {
+    min-height: 285px;
+    padding: 1.4rem 0.85rem;
+  }
+
+  .why-choose-us-icon {
+    width: 80px;
+    height: 80px;
+  }
+
+  .why-choose-us-icon svg {
+    width: 46px;
+    height: 46px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 900px) {
+  main > .section.why-choose-us-section {
+    min-height: 0;
+    padding-block: 3.5rem;
+  }
+
+  .why-choose-us-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .why-choose-us-card {
+    min-height: 270px;
+    padding: 1.75rem 1rem;
+  }
+
+  .why-choose-us-heading {
+    margin-bottom: 2.5rem;
+  }
+
+  .why-choose-us-heading h2 {
+    font-size: clamp(2.5rem, 6vw, 3.8rem);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  main > .section.why-choose-us-section {
+    padding-block: 3rem;
+    background-position: center;
+  }
+
+  .why-choose-us-heading {
+    margin-bottom: 2rem;
+  }
+
+  .why-choose-us-eyebrow {
+    gap: 0.7rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+  }
+
+  .why-choose-us-eyebrow span {
+    width: 28px;
+  }
+
+  .why-choose-us-heading h2 {
+    font-size: clamp(2.3rem, 9vw, 3rem);
+  }
+
+  .why-choose-us-description {
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  .why-choose-us-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .why-choose-us-card {
+    min-height: 0;
+    padding: 1.6rem 1.25rem;
+    border-radius: 22px;
+  }
+
+  .why-choose-us-icon {
+    width: 76px;
+    height: 76px;
+    margin-bottom: 0.9rem;
+  }
+
+  .why-choose-us-card h3 {
+    font-size: 1.4rem;
+  }
+
+  .why-choose-us-card p {
+    max-width: 300px;
+    font-size: 0.95rem;
+  }
+}
+
+/* Short desktop viewports */
+@media (max-height: 750px) and (min-width: 901px) {
+  main > .section.why-choose-us-section {
+    padding-block: 1.5rem;
+  }
+
+  .why-choose-us-heading {
+    margin-bottom: 1.5rem;
+  }
+
+  .why-choose-us-heading h2 {
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+  }
+
+  .why-choose-us-description {
+    margin-top: 0.7rem;
+  }
+
+  .why-choose-us-card {
+    min-height: 245px;
+    padding: 1rem 0.8rem;
+  }
+
+  .why-choose-us-icon {
+    width: 68px;
+    height: 68px;
+    margin-bottom: 0.65rem;
+  }
+
+  .why-choose-us-icon svg {
+    width: 40px;
+    height: 40px;
+  }
+
+  .why-choose-us-divider {
+    margin-block: 0.65rem;
+  }
+}
+
+/* =================================================
+   04. WHY CHOOSE US SECTION RESPONSIVE ENDED
+================================================== */
+
+/* =================================================
+   05. OUR PORTFOLIO SECTION RESPONSIVE STARTED
+================================================== */
+@media (max-width: 1024px) {
+  main > .section.portfolio-section {
+    min-height: 0;
+    padding-block: 3.5rem;
+  }
+  .portfolio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+  .portfolio-heading {
+    margin-bottom: 2rem;
+  }
+  .portfolio-card-caption h3 {
+    font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  }
+}
+@media (max-width: 600px) {
+  main > .section.portfolio-section {
+    padding-block: 3rem;
+  }
+  .portfolio-eyebrow {
+    gap: 0.75rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.15em;
+  }
+  .portfolio-eyebrow span {
+    width: 40px;
+  }
+  .portfolio-heading h2 {
+    font-size: clamp(2.2rem, 8.5vw, 3.2rem);
+  }
+  .portfolio-description {
+    font-size: 0.98rem;
+    line-height: 1.6;
+  }
+  .portfolio-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.15rem;
+  }
+  .portfolio-card {
+    max-width: 440px;
+    width: 100%;
+    margin-inline: auto;
+    border-radius: 20px;
+  }
+  .portfolio-card-caption {
+    min-height: 66px;
+  }
+  .portfolio-card-caption h3 {
+    font-size: 1.35rem;
+  }
+}
+@media (max-height: 720px) and (min-width: 1025px) {
+  main > .section.portfolio-section {
+    min-height: 0;
+    padding-block: 1.5rem;
+  }
+  .portfolio-heading {
+    margin-bottom: 1.5rem;
+  }
+  .portfolio-heading h2 {
+    font-size: clamp(2.5rem, 4vw, 3.8rem);
+  }
+  .portfolio-card-caption {
+    min-height: 60px;
+    padding-block: 0.65rem;
+  }
+}
+/* =================================================
+   05. OUR PORTFOLIO SECTION RESPONSIVE ENDED
+================================================== */
+
+/* PORTFOLIO LIGHTBOX RESPONSIVE STARTED */
+@media (max-width: 600px) {
+  .portfolio-lightbox {
+    padding: 4.5rem 0.65rem 5rem;
+  }
+  .portfolio-lightbox-image {
+    max-height: calc(100dvh - 12rem);
+  }
+  .portfolio-lightbox button {
+    width: 40px;
+    height: 40px;
+  }
+  .portfolio-lightbox-prev,
+  .portfolio-lightbox-next {
+    top: auto;
+    bottom: 1rem;
+    transform: none;
+  }
+  .portfolio-lightbox-prev {
+    left: calc(50% - 55px);
+  }
+  .portfolio-lightbox-next {
+    right: calc(50% - 55px);
+  }
+  .portfolio-lightbox-caption {
+    font-size: 0.9rem;
+  }
+}
+/* PORTFOLIO LIGHTBOX RESPONSIVE ENDED */
+
+/* =================================================
+   06. HOW IT WORKS SECTION RESPONSIVE STARTED
+================================================== */
+
+@media (max-width: 1024px) {
+  .how-it-works-content {
+    padding-inline: clamp(1.5rem, 3vw, 2.5rem);
+  }
+
+  .how-it-works-heading h2 {
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+  }
+
+  .how-it-works-step {
+    grid-template-columns: 48px 38px minmax(0, 1fr);
+    gap: 0.65rem;
+  }
+
+  .how-it-works-step-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .how-it-works-step:not(:last-child)::after {
+    left: 23px;
+    top: calc(50% + 24px);
+  }
+}
+
+@media (max-width: 767px) {
+  main > .section.how-it-works-section {
+    min-height: 0;
+    padding-block: 0;
+  }
+
+  .how-it-works-container {
+    min-height: 0;
+  }
+
+  .how-it-works-grid {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+    gap: 1.5rem;
+  }
+
+  .how-it-works-visual {
+    height: clamp(300px, 75vw, 460px);
+  }
+
+  .how-it-works-visual img {
+    position: static;
+    height: 100%;
+    min-height: 0;
+    object-position: center 40%;
+  }
+
+  .how-it-works-content {
+    padding: 1rem 0 2.5rem;
+  }
+
+  .how-it-works-heading {
+    margin-bottom: 2rem;
+  }
+
+  .how-it-works-heading h2 {
+    font-size: clamp(2.2rem, 7vw, 3.2rem);
+  }
+
+  .how-it-works-steps {
+    gap: 1.5rem;
+  }
+
+  .how-it-works-cta {
+    margin-top: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .how-it-works-content {
+    padding-block: 2rem 2.5rem;
+  }
+
+  .how-it-works-heading h2 {
+    font-size: clamp(2rem, 8vw, 2.6rem);
+  }
+
+  .how-it-works-heading p {
+    font-size: 0.95rem;
+  }
+
+  .how-it-works-step {
+    grid-template-columns: 42px 32px minmax(0, 1fr);
+    gap: 0.55rem;
+  }
+
+  .how-it-works-step-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .how-it-works-step-icon svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .how-it-works-step:not(:last-child)::after {
+    left: 20px;
+    top: calc(50% + 21px);
+  }
+
+  .how-it-works-number {
+    font-size: 1.4rem;
+  }
+
+  .how-it-works-step-text {
+    padding-left: 0.65rem;
+  }
+
+  .how-it-works-step-text h3 {
+    font-size: 1.1rem;
+  }
+
+  .how-it-works-step-text p {
+    font-size: 0.85rem;
+  }
+
+  .how-it-works-cta {
+    width: 100%;
+    gap: 0.65rem;
+    padding-inline: 0.8rem;
+  }
+}
+
+@media (max-height: 720px) and (min-width: 1025px) {
+  .how-it-works-container {
+    min-height: 0;
+  }
+
+  .how-it-works-content {
+    padding-block: 1.5rem;
+  }
+
+  .how-it-works-heading {
+    margin-bottom: 1.25rem;
+  }
+
+  .how-it-works-heading h2 {
+    font-size: clamp(2.3rem, 3vw, 3rem);
+  }
+
+  .how-it-works-steps {
+    gap: 1rem;
+  }
+
+  .how-it-works-cta {
+    margin-top: 1.5rem;
+  }
+}
+
+/* =================================================
+   06. HOW IT WORKS SECTION RESPONSIVE ENDED
+================================================== */
+
+/* =================================================
+   07. PRICING & PACKAGES SECTION RESPONSIVE STARTED
+================================================== */
+
+@media (max-width: 1100px) {
+  .pricing-grid {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 1rem;
+  }
+
+  .pricing-card {
+    padding: 1.2rem;
+  }
+
+  .pricing-card-description,
+  .pricing-card .pricing-features {
+    margin-left: 0;
+  }
+
+  .pricing-featured {
+    grid-template-columns: minmax(0, 0.38fr) minmax(0, 0.62fr);
+  }
+}
+
+@media (max-width: 900px) {
+  main > .section.pricing-section {
+    min-height: 0;
+    padding-block: 3.5rem;
+  }
+
+  .pricing-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .pricing-standard-packages {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+  }
+
+  .pricing-featured {
+    grid-template-columns: minmax(0, 0.45fr) minmax(0, 0.55fr);
+    min-height: 450px;
+  }
+
+  .pricing-featured-content {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  main > .section.pricing-section {
+    padding-block: 3rem;
+  }
+
+  .pricing-heading {
+    margin-bottom: 2rem;
+  }
+
+  .pricing-heading h2 {
+    font-size: clamp(2.3rem, 8.5vw, 3.2rem);
+  }
+
+  .pricing-eyebrow {
+    gap: 0.6rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+  }
+
+  .pricing-eyebrow span {
+    width: 30px;
+  }
+
+  .pricing-description {
+    font-size: 0.95rem;
+  }
+
+  .pricing-standard-packages {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .pricing-card {
+    padding: 1.4rem;
+  }
+
+  .pricing-card-heading {
+    align-items: flex-start;
+  }
+
+  .pricing-featured {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+
+  .pricing-featured-image {
+    height: 260px;
+  }
+
+  .pricing-featured-image img {
+    object-position: center 55%;
+  }
+
+  .pricing-featured-content {
+    padding: 1.5rem;
+  }
+
+  .pricing-featured h3 {
+    font-size: 2.4rem;
+  }
+
+  .pricing-featured-price {
+    font-size: 2.8rem;
+  }
+
+  .pricing-cta {
+    align-self: stretch;
+  }
+}
+
+@media (max-width: 360px) {
+  .pricing-card-top {
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .pricing-card-icon {
+    flex-basis: 45px;
+    width: 45px;
+    height: 45px;
+  }
+
+  .pricing-card h3 {
+    font-size: 1.4rem;
+  }
+
+  .pricing-price {
+    font-size: 1.5rem;
+  }
+
+  .pricing-featured-label {
+    font-size: 0.6rem;
+  }
+}
+
+@media (min-width: 901px) and (max-width: 1100px) {
+  .pricing-card {
+    padding: 16px;
+  }
+
+  .pricing-featured-content {
+    padding: 16px;
+  }
+}
+
+@media (max-height: 750px) and (min-width: 901px) {
+  main > .section.pricing-section {
+    padding-block: 10px;
+  }
+
+  .pricing-heading {
+    margin-bottom: 12px;
+  }
+
+  .pricing-heading h2 {
+    font-size: clamp(2.2rem, 3.2vw, 3rem);
+  }
+
+  .pricing-featured {
+    min-height: 0;
+  }
+
+  .pricing-featured-content {
+    padding-block: 12px;
+  }
+
+  .pricing-card {
+    padding-block: 12px;
+  }
+
+  .pricing-featured h3 {
+    font-size: clamp(1.7rem, 2.1vw, 2.2rem);
+  }
+
+  .pricing-featured-price {
+    font-size: clamp(2rem, 2.6vw, 2.7rem);
+  }
+}
+
+/* =================================================
+   07. PRICING & PACKAGES SECTION RESPONSIVE ENDED
+================================================== */
+
+/* =================================================
+   09. CONTACT / CTA SECTION RESPONSIVE STARTED
+================================================== */
+
+@media (max-width: 900px) {
+  main > .section.contact-section {
+    min-height: 0;
+    padding-block: 3rem;
+    background-position: 65% center;
+  }
+
+  .contact-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+
+  .contact-information {
+    max-width: 650px;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  .contact-eyebrow {
+    justify-content: center;
+  }
+
+  .contact-description,
+  .contact-demo-note {
+    margin-inline: auto;
+  }
+
+  .contact-details {
+    max-width: 420px;
+    margin-inline: auto;
+    text-align: left;
+  }
+
+  .contact-form-card {
+    max-width: 520px;
+  }
+}
+
+@media (max-width: 600px) {
+  main > .section.contact-section {
+    padding-block: 2.5rem;
+    background-image:
+      linear-gradient(rgba(255, 246, 242, 0.86), rgba(255, 246, 242, 0.78)),
+      url("../images/contact/contact-spa-background.webp");
+  }
+
+  .contact-title {
+    font-size: clamp(2.5rem, 10vw, 3.5rem);
+  }
+
+  .contact-description {
+    font-size: 0.95rem;
+  }
+
+  .contact-detail {
+    font-size: 0.88rem;
+  }
+
+  .contact-form {
+    padding: 1.2rem 1rem;
+  }
+
+  .contact-form-heading {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-height: 700px) and (min-width: 901px) {
+  main > .section.contact-section {
+    padding-block: 1.5rem;
+  }
+
+  .contact-layout {
+    gap: 2rem;
+  }
+
+  .contact-form {
+    gap: 0.45rem;
+    padding-block: 1rem;
+  }
+
+  .contact-description {
+    margin-block: 0.8rem 1rem;
+  }
+}
+
+/* =================================================
+   09. CONTACT / CTA SECTION RESPONSIVE ENDED
+================================================== */
+
+/* =================================================
+   FOOTER RESPONSIVE STARTED
+================================================== */
+
+@media (max-width: 1024px) {
+  .footer-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .site-footer {
+    padding-top: 3.5rem;
+    padding-bottom: 9rem;
+  }
+
+  .footer-container {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+
+  .footer-description {
+    max-width: 520px;
+  }
+
+  .footer-title {
+    margin-bottom: 1.5rem;
+  }
+
+  .footer-orchids {
+    width: 260px;
+    max-width: 65%;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-footer {
+    padding-top: 3rem;
+    padding-bottom: 8rem;
+  }
+
+  .footer-container {
+    gap: 2rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .footer-brand .brand-icon {
+    max-width: 38px;
+    max-height: 38px;
+  }
+
+  .footer-brand .brand-wordmark {
+    max-width: 145px;
+  }
+
+  .footer-brand-divider {
+    height: 48px;
+  }
+
+  .footer-tagline {
+    font-size: 1.45rem;
+  }
+
+  .footer-title {
+    font-size: 1.6rem;
+  }
+
+  .footer-copyright {
+    font-size: 0.78rem;
+  }
+
+  .footer-copyright-separator {
+    margin-inline: 0.35rem;
+  }
+
+  .footer-orchids {
+    width: 220px;
+    max-width: 70%;
+  }
+}
+
+/* =================================================
+   FOOTER RESPONSIVE ENDED
+================================================== */
