@@ -1980,8 +1980,8 @@ main > .section.testimonials-section {
   align-items: center;
   position: relative;
   isolation: isolate;
-  min-height: calc(100svh - var(--header-height, 80px));
-  padding: clamp(24px, 4vh, 42px) 0;
+  min-height: calc(96svh - var(--header-height, 80px));
+  padding: clamp(18px, 3vh, 30px) 0;
   overflow: hidden;
   border: 0;
   background:
@@ -2140,8 +2140,9 @@ main > .section.testimonials-section::after {
   min-width: 0;
   display: flex;
   flex-direction: column;
-  min-height: 300px;
-  padding: clamp(18px, 2vw, 25px);
+  min-height: 270px;
+  padding: clamp(18px, 2vw, 16px);
+  margin: 12px 0 10px;
   border: 1px solid #dfb8b7;
   border-top: 4px solid #8a2850;
   border-radius: 22px;
@@ -2156,7 +2157,7 @@ main > .section.testimonials-section::after {
 }
 .testimonial-avatar {
   display: block;
-  flex: 0 0 90px;
+  flex: 0 0 72px;
   width: 90px;
   height: 90px;
   border: 3px solid #d4a367;
@@ -2192,7 +2193,7 @@ main > .section.testimonials-section::after {
 }
 .testimonial-quote {
   flex: 1;
-  margin: 20px 0 18px;
+  margin: 10px 0 8px;.
   color: #38242f;
   font-family: var(--font-heading, Georgia, serif);
   font-size: clamp(1.02rem, 1.16vw, 1.12rem);
@@ -2202,7 +2203,7 @@ main > .section.testimonials-section::after {
 }
 .testimonial-card-footer {
   margin-top: auto;
-  padding-top: 13px;
+  padding-top: 8px;
   border-top: 1px solid #eeded9;
 }
 .testimonial-card-rule {
