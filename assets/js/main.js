@@ -77,10 +77,62 @@
     });
   }
 
-  function initGlobal() {
-    initNavigation();
-    initCopyrightYear();
+
+/* ==========================================
+   BACK-TO-TOP BUTTON STARTED
+========================================== */
+
+function initBackToTop() {
+  const button = document.createElement("button");
+
+  button.type = "button";
+  button.className = "back-to-top";
+  button.setAttribute("aria-label", "Back to top");
+  button.setAttribute("title", "Back to top");
+  button.innerHTML = "&#8593;";
+
+  document.body.appendChild(button);
+
+  const visibilityThreshold = 400;
+
+  function updateButtonVisibility() {
+    button.classList.toggle(
+      "is-visible",
+      window.scrollY > visibilityThreshold
+    );
   }
+
+  button.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+
+  window.addEventListener("scroll", updateButtonVisibility, {
+    passive: true
+  });
+
+  updateButtonVisibility();
+}
+
+/* ==========================================
+   BACK-TO-TOP BUTTON ENDED
+========================================== */
+
+/* ==========================================
+   GLOBAL WEBSITE INITIALIZATION STARTED
+========================================== */
+
+function initGlobal() {
+  initNavigation();
+  initCopyrightYear();
+  initBackToTop();
+}
+
+/* ==========================================
+   GLOBAL WEBSITE INITIALIZATION ENDED
+========================================== */
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", initGlobal, {
